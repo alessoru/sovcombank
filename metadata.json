@@ -1,0 +1,5 @@
+{
+  "name": "Minimalist Image Gallery",
+  "description": "A clean, single-page image gallery with an administrative panel to manage images. Features a responsive grid, smooth animations, and a lightbox for fullscreen viewing.",
+  "requestFramePermissions": []
+}
